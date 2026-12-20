@@ -1,10 +1,13 @@
 # Logstream 50K (Lite) — Zero-Jank Virtualized Terminal
 
-Vanilla HTML + CSS + JavaScript. No React, no TanStack Virtual, no UI libraries, no build step.
-Open `index.html` (or serve the folder statically) and it runs.
+**Live site:** [_paste your deployed URL here_](https://aadikrishna369.github.io/logstream-lite/)
+**Screenshots / recording:**
 
-**Live site:** _paste your deployed URL here_
-**Screenshots / recording:** _add `screenshot.png` or a short screen recording here_
+<img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/9d5f0aa3-f0e2-453f-b1f9-32128cdb757c" />
+
+https://github.com/user-attachments/assets/662216a5-d22b-413c-bee6-03ea0d9ea9aa
+
+
 
 ## Features
 - 50,000 initial logs + a live stream of 25 logs/second, rendered through a fixed pool of DOM rows.
@@ -15,17 +18,6 @@ Open `index.html` (or serve the folder statically) and it runs.
 - Optional regex mode (`.*` button) with invalid-pattern error handling.
 - Stats bar: Total Logs, Filtered Count, Active DOM Nodes (a real `querySelectorAll` count), Pause / Resume stream.
 - Memory cap: above 200,000 logs the oldest 10,000 are dropped and the scroll position is compensated so the reader doesn't jump.
-
-## Files
-| File | Role |
-|---|---|
-| `index.html` | Semantic terminal-dashboard layout |
-| `style.css` | Dark theme, fixed 24px row height, `will-change: transform` on the row container |
-| `generator.js` | Log source: `LogGenerator.initial(n)` and `LogGenerator.start(onBatch, rate)` |
-| `app.js` | Virtualization, filtering, search, auto-scroll |
-
-> `generator.js` is the only file that knows the log shape `{ id, ts, level, svc, msg }`.
-> To use the official starter stream, adapt its output to that shape there.
 
 ## README Questions
 
