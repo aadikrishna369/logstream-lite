@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logstream 50K</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="logo">&gt;_</span>
+    <div>
+      <h1>LOGSTREAM <b>50K</b></h1>
+      <p><span id="statusDot" class="dot live"></span><span id="statusText">LIVE &middot; 25 logs/s</span></p>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="Live stats">
+    <div class="stat"><span>Total Logs</span><b id="sTotal">0</b></div>
+    <div class="stat"><span>Filtered Count</span><b id="sFiltered">0</b></div>
+    <div class="stat"><span>Active DOM Nodes</span><b id="sDom">0</b><i>/ 60 cap</i></div>
+    <button id="pauseBtn" class="btn primary" type="button">&#10074;&#10074; Pause stream</button>
+  </div>
+</header>
+
+<section class="toolbar">
+  <div class="chips" role="group" aria-label="Filter by log level">
+    <button class="chip lvl-INFO" data-lvl="INFO" aria-pressed="true" type="button">INFO</button>
+    <button class="chip lvl-DEBUG" data-lvl="DEBUG" aria-pressed="true" type="button">DEBUG</button>
+    <button class="chip lvl-WARN" data-lvl="WARN" aria-pressed="true" type="button">WARN</button>
+    <button class="chip lvl-ERROR" data-lvl="ERROR" aria-pressed="true" type="button">ERROR</button>
+  </div>
+
+  <div class="search">
+    <input id="q" type="search" placeholder="Search logs&hellip;  (Enter = next, Shift+Enter = prev)" autocomplete="off" spellcheck="false" aria-label="Search logs">
+    <button id="reBtn" class="btn tiny" type="button" aria-pressed="false" title="Regex mode">.*</button>
+    <span id="matchInfo" class="match-info"></span>
+    <button id="prevBtn" class="btn tiny" type="button" title="Previous match">&#9650; Prev</button>
+    <button id="nextBtn" class="btn tiny" type="button" title="Next match">Next &#9660;</button>
+  </div>
+</section>
+
+<main class="term">
+  <div class="cols"><span>TIME</span><span>LEVEL</span><span>SERVICE</span><span>MESSAGE</span></div>
+  <div id="viewport" class="viewport" tabindex="0" aria-label="Log output">
+    <div id="spacer" class="spacer"><div id="rows" class="rows"></div></div>
+  </div>
+  <button id="jump" class="jump" type="button" hidden>&#8595; Jump to Latest</button>
+</main>
+
+<script src="generator.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
