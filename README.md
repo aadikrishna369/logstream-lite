@@ -1,8 +1,8 @@
 # Logstream 50K (Lite) — Zero-Jank Virtualized Terminal
 
-**Live site:** [_paste your deployed URL here_](https://aadikrishna369.github.io/logstream-lite/)
-**Screenshots / recording:**
+**Live site:** https://aadikrishna369.github.io/logstream-lite/
 
+**Screenshots / recording:**
 <img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/9d5f0aa3-f0e2-453f-b1f9-32128cdb757c" />
 
 https://github.com/user-attachments/assets/662216a5-d22b-413c-bee6-03ea0d9ea9aa
